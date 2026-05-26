@@ -1,0 +1,22 @@
+# Android build outputs
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Credentials — never commit
+keystore.properties
+*.keystore
+*.jks
+
+# Claude-generated / dev-only markdown (keep README.md)
+*.md
+!README.md
+
+# Dev logs
+DEVELOPMENT_LOG.txt
